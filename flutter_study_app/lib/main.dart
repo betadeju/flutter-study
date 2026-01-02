@@ -96,6 +96,10 @@ class _MyHomePageState extends State<MyHomePage> {
       body: Center(
         // Center is a layout widget. It takes a single child and positions it
         // in the middle of the parent.
+
+        //Padding is the white "matting" inside the frame that surrounds the art. 
+        //It makes the frame look larger and gives the art space to breathe.
+        // Margin is the empty wall space between that frame and the next painting.
         child: Container (
           height: double.infinity,
           width: double.infinity,
