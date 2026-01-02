@@ -108,25 +108,6 @@ class _MyHomePageState extends State<MyHomePage> {
           decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(25.0), 
                         color: Colors.yellow),//BoxDecoration
-          
-          child: Container (
-          height: double.infinity,
-          width: double.infinity,
-          margin: EdgeInsets.all(30.0),// Space outside the box (separating it from other widgets)
-          decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(25.0), 
-                        color: Colors.purple
-          ),//BoxDecoration
-          child: Text(
-              'hello from beta',
-              style: TextStyle(
-                fontSize: 24,
-                color: Colors.blue,
-                fontWeight: FontWeight.bold,
-              ),
-              textAlign: TextAlign.center,
-            ),
-         ),
         ),
       ),
       floatingActionButton: FloatingActionButton(
