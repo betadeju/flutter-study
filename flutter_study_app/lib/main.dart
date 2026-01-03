@@ -100,15 +100,30 @@ class _MyHomePageState extends State<MyHomePage> {
         //Padding is the white "matting" inside the frame that surrounds the art. 
         //It makes the frame look larger and gives the art space to breathe.
         // Margin is the empty wall space between that frame and the next painting.
-        child: Container (
-          height: double.infinity,
-          width: double.infinity,
-          margin: EdgeInsets.all(20.0),
-          padding: EdgeInsets.all(20.0),//Space inside the box (between the border and the child).
-          decoration: BoxDecoration(
-                        borderRadius: BorderRadius.circular(25.0), 
-                        color: Colors.yellow),//BoxDecoration
-        ),
+       child : Container(
+              color: Colors.black,
+             
+              child :   
+                Column (
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                  Container(
+                        height: 100.0,
+                        width: 100.0,
+                        decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(25.0), 
+                                      color: Colors.yellow),//BoxDecoration
+                  ),//container in column
+                  Container(
+                        height: 100.0,
+                        width: 100.0,
+                        decoration: BoxDecoration(
+                                      borderRadius: BorderRadius.circular(25.0), 
+                                      color: Colors.yellow),//BoxDecoration
+                  ),//container in column
+              ]
+            ) //Column
+       ) //Container
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
