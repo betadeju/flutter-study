@@ -101,11 +101,11 @@ class _MyHomePageState extends State<MyHomePage> {
         //It makes the frame look larger and gives the art space to breathe.
         // Margin is the empty wall space between that frame and the next painting.
        child : Container(
-              color: Colors.black,
-             
-              child :   
-                Column (
-              mainAxisSize: MainAxisSize.min,
+              color: Colors.black38,
+              height: double.infinity,
+              child : Row( //for columns the main axis is horizonal and for rows its vertical 
+              // the cross axis is opposite to main axis
+              crossAxisAlignment : CrossAxisAlignment.start,
               children: [
                   Container(
                         height: 100.0,
