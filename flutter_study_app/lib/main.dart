@@ -93,41 +93,9 @@ class _MyHomePageState extends State<MyHomePage> {
         // the App.build method, and use it to set our appbar title.
         title: Text(widget.title),
       ),
-      body: Center(
-        // Center is a layout widget. It takes a single child and positions it
-        // in the middle of the parent.
-
-        //Padding is the white "matting" inside the frame that surrounds the art. 
-        //It makes the frame look larger and gives the art space to breathe.
-        // Margin is the empty wall space between that frame and the next painting.
-       child : Container(
-              color: Colors.black38,
-              child : Row( //for columns the main axis is horizonal and for rows its vertical 
-              // the cross axis is opposite to main axis
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                  Container(
-                        height: 100.0,
-                        width: 100.0,
-                        decoration: BoxDecoration(
-                                      borderRadius: BorderRadius.circular(25.0), 
-                                      color: Colors.yellow),//BoxDecoration
-                        child : Center(
-                                child : Text('I am center',
-                                        style: TextStyle(color: Colors.black, fontSize: 16.0))
-                        )
-                  ),//container in column
-                  Container(
-                        height: 100.0,
-                        width: 100.0,
-                        decoration: BoxDecoration(
-                                      borderRadius: BorderRadius.circular(25.0), 
-                                      color: Colors.yellow)//BoxDecoration
-                  ),//container in column
-              ]
-            ) //Column
-       ) //Container
-      ),
+      body: Image.asset('assets/images/bg.jpg',
+        height: double.infinity,
+        fit: BoxFit.cover),
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
         tooltip: 'Increment',
