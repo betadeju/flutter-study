@@ -102,10 +102,9 @@ class _MyHomePageState extends State<MyHomePage> {
         // Margin is the empty wall space between that frame and the next painting.
        child : Container(
               color: Colors.black38,
-              height: double.infinity,
               child : Row( //for columns the main axis is horizonal and for rows its vertical 
               // the cross axis is opposite to main axis
-              crossAxisAlignment : CrossAxisAlignment.start,
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
               children: [
                   Container(
                         height: 100.0,
@@ -113,13 +112,17 @@ class _MyHomePageState extends State<MyHomePage> {
                         decoration: BoxDecoration(
                                       borderRadius: BorderRadius.circular(25.0), 
                                       color: Colors.yellow),//BoxDecoration
+                        child : Center(
+                                child : Text('I am center',
+                                        style: TextStyle(color: Colors.black, fontSize: 16.0))
+                        )
                   ),//container in column
                   Container(
                         height: 100.0,
                         width: 100.0,
                         decoration: BoxDecoration(
                                       borderRadius: BorderRadius.circular(25.0), 
-                                      color: Colors.yellow),//BoxDecoration
+                                      color: Colors.yellow)//BoxDecoration
                   ),//container in column
               ]
             ) //Column
