@@ -105,7 +105,10 @@ class _MyHomePageState extends State<MyHomePage> {
                 leading: Icon(Icons.account_circle),
                 tileColor: Colors.red,
                 title : Text('Hello List Tile'),
-                trailing: Text('I am trailing')
+                trailing: Text('I am trailing'),
+                onTap: () {
+                  print('ListTile tapped');
+                },
               )
              
         ]
