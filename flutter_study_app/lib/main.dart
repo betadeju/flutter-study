@@ -94,24 +94,15 @@ class _MyHomePageState extends State<MyHomePage> {
         title: Text(widget.title),
         leading :Icon(Icons.notifications, color : Colors.green)
       ),
-      body: Stack (
-        children : [
-              SizedBox (
-                height: 300,
-                child : Center (
-                  child :  Text ("hello stacks"))
-              ), //SizedBox
-              ListTile(
-                leading: Icon(Icons.account_circle),
-                tileColor: Colors.red,
-                title : Text('Hello List Tile'),
-                trailing: Text('I am trailing'),
-                onTap: () {
-                  print('ListTile tapped');
-                },
-              )
-             
-        ]
+      body: Wrap(
+          children:[
+            Text('hello i am testing row  ,hello i am testing row  , hello i am testing row  '),
+            Text('hello i am testing row'),
+            Text('hello i am testing row'),
+            Text('hello i am testing row'),
+            Text('hello i am testing row'),
+            Text('hello i am testing row'),
+          ]
       ),
       
       
