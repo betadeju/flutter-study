@@ -96,17 +96,17 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       body: Stack (
         children : [
-              Image.asset('assets/images/bg.jpg',
-              fit: BoxFit.cover,
-              height : 300
-              
-              ),//image asset
               SizedBox (
                 height: 300,
                 child : Center (
                   child :  Text ("hello stacks"))
-
-              ) //SizedBox
+              ), //SizedBox
+              ListTile(
+                leading: Icon(Icons.account_circle),
+                tileColor: Colors.red,
+                title : Text('Hello List Tile'),
+                trailing: Text('I am trailing')
+              )
              
         ]
       ),
