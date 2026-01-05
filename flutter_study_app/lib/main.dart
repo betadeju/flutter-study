@@ -93,9 +93,27 @@ class _MyHomePageState extends State<MyHomePage> {
         // the App.build method, and use it to set our appbar title.
         title: Text(widget.title),
       ),
-      body: Image.asset('assets/images/bg.jpg',
-        height: double.infinity,
-        fit: BoxFit.cover),
+      body: Stack (
+        children : [
+              Image.asset('assets/images/bg.jpg',
+              fit: BoxFit.cover,
+              height : 300
+              
+              ),//image asset
+              SizedBox (
+                height: 300,
+                child : Center (
+                  child :  Text ("hello stacks"))
+
+              ) //SizedBox
+             
+        ]
+      ),
+      
+      
+      
+      
+     
       floatingActionButton: FloatingActionButton(
         onPressed: _incrementCounter,
         tooltip: 'Increment',
