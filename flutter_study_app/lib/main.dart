@@ -9,32 +9,30 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp( //the theme of the app
-         debugShowCheckedModeBanner: false,
-         theme : ThemeData(
-            colorScheme : ColorScheme.fromSeed(
-                  seedColor: Colors.teal,
-            brightness: Brightness.dark,
-            ),
-         ), // theming the app with a seed color or application body colors
-         home : Scaffold ( // the skeleton of the app
-            appBar: AppBar(
-              title : Text('Flutter Study App'),
-              centerTitle: true,
-              leading: Icon(Icons.menu),
-              backgroundColor: Colors.teal[700],
-              actions : [
-                IconButton(
-                  icon: Icon(Icons.search),
-                  onPressed: () {
-                    print('Search button pressed');
-                  },
-                ),
-              ]
-            )
-
-          
-         )
+    return MaterialApp(
+      //the theme of the app
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.teal,
+          brightness: Brightness.dark,
+        ),
+      ), // theming the app with a seed color or application body colors
+      home: Scaffold(
+        // the skeleton of the app
+        appBar: AppBar(title: Text('Flutter Study App'), centerTitle: true),
+        bottomNavigationBar: NavigationBar(
+          destinations: [
+            NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
+            NavigationDestination(icon: Icon(Icons.person), label: 'Account'),
+          ],
+          onDestinationSelected: (int value) {
+            print(value); // prints the index of the selected destination
+          },
+          selectedIndex:
+              0, // default selected index or item from the navigation bar
+        ),
+      ),
     );
   }
 }
