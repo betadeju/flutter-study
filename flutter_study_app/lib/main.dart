@@ -20,6 +20,14 @@ class MyApp extends StatelessWidget {
       ), // theming the app with a seed color or application body colors
       home: Scaffold(
         // the skeleton of the app
+        floatingActionButton: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            FloatingActionButton(onPressed: () {}, child: Icon(Icons.add)),
+            SizedBox(height: 10),
+            FloatingActionButton(onPressed: () {}, child: Icon(Icons.add)),
+          ],
+        ),
         appBar: AppBar(title: Text('Flutter Study App'), centerTitle: true),
         bottomNavigationBar: NavigationBar(
           destinations: [
