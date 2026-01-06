@@ -20,6 +20,14 @@ class MyApp extends StatelessWidget {
       ), // theming the app with a seed color or application body colors
       home: Scaffold(
         // the skeleton of the app
+        drawer: Drawer(
+          child: Column(
+            children: [
+              DrawerHeader(child: Text('Welcome User')),
+              ListTile(title: Text('Log out')),
+            ],
+          ),
+        ),
         floatingActionButton: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
