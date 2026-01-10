@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_study_app/widgets/navbar_widget.dart';
+import 'package:flutter_study_app/views/widget_tree.dart';
 
 void main() {
   runApp(const MyApp());
@@ -28,10 +28,7 @@ class _MyappState extends State<MyApp> {
           brightness: Brightness.dark,
         ),
       ),
-      home: Scaffold(
-        appBar: AppBar(title: Text('Flutter Study App')),
-        bottomNavigationBar: NavbarWidget(),
-      ),
+      home: WidgetTree(),
     );
   }
 }
