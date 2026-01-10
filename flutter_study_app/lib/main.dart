@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_study_app/widgets/navbar_widget.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,7 +18,6 @@ class MyApp extends StatefulWidget {
 }
 
 class _MyappState extends State<MyApp> {
-  int currentIndex = 0;
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
@@ -30,18 +30,7 @@ class _MyappState extends State<MyApp> {
       ),
       home: Scaffold(
         appBar: AppBar(title: Text('Flutter Study App')),
-        bottomNavigationBar: NavigationBar(
-          destinations: [
-            NavigationDestination(icon: Icon(Icons.home), label: 'Home'),
-            NavigationDestination(icon: Icon(Icons.person), label: 'Profile'),
-          ],
-          onDestinationSelected: (int value) {
-            setState(() {
-              currentIndex = value;
-            });
-          },
-          selectedIndex: currentIndex,
-        ),
+        bottomNavigationBar: NavbarWidget(),
       ),
     );
   }
