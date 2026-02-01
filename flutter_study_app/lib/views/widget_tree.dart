@@ -12,7 +12,10 @@ class WidgetTree extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text('Flutter Study App')),
+      appBar: AppBar(
+        title: Text('Flutter Study App'),
+        actions: [IconButton(onPressed: () {}, icon: Icon(Icons.light_mode))],
+      ),
       body: ValueListenableBuilder(
         valueListenable: selectedPageNotifier,
         builder: (BuildContext context, dynamic selectedPage, Widget? child) {
